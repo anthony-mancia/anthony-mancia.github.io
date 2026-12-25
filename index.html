@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Anthony Mancia | Technology, data and project delivery</title>
+<meta name="description" content="Anthony Mancia manages construction projects and solves operational problems with data, cloud and AI. Based in Springfield, Virginia.">
+<meta property="og:title" content="Anthony Mancia">
+<meta property="og:description" content="Construction project manager who solves operational problems with data, cloud and AI.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23f7faf8' d='M0 0h32v32H0z'/%3E%3Cpath d='M3 3h26v26H16M3 3v26h4' fill='none' stroke='%2312352c' stroke-width='5'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="wrap">
+  <nav class="plan" aria-label="Sections">
+    <div class="main">
+      <h1>I manage construction projects and fix slow processes with technology.</h1>
+      <p>I’m Anthony Mancia, an Information Systems graduate and AWS Certified Cloud Practitioner in Springfield, Virginia. I like problems where the people, the process and the software all need sorting out.</p>
+    </div>
+    <a class="room projects" href="#projects"><i></i><strong>Projects</strong><span>What I built, and what I’d change</span></a>
+    <a class="room work" href="#work"><i></i><strong>Work</strong><span>Running jobs, crews and clients</span></a>
+    <a class="room background" href="#background"><i></i><strong>Background</strong><span>Training and tools</span></a>
+    <a class="room contact" href="#contact"><i></i><strong>Contact</strong><span>Email, LinkedIn or GitHub</span></a>
+  </nav>
+</header>
+<main class="wrap">
+<section id="projects">
+  <h2>Projects</h2>
+  <article class="project">
+    <div class="copy">
+      <h3>Predicting New York ride fares</h3>
+      <p>Could a few trip details predict what a ride will cost? I cleaned 200,000 New York ride records down to 191,000 usable trips, compared five models, and built a Streamlit app where you pick two points on a map and get a fare.</p>
+      <p>The best version explains about 90% of the variation in fares and is off by $1.52 on average, against an average fare of $11.26.</p>
+      <p><strong>What I’d change:</strong> combining all five models beat XGBoost alone by less than three cents a ride. For a real client I’d ship the single model, because it’s cheaper to run and easier to explain.</p>
+      <p><a href="https://github.com/anthony-mancia/AI-Uber-App">See the code and analysis on GitHub</a></p>
+    </div>
+    <figure>
+      <figcaption>Average error per ride, by model (lower is better)</figcaption>
+      <dl class="bars">
+        <dt>All five combined</dt><dd class="best"><span><b style="width:59.8%"></b></span><em>$1.52</em></dd>
+        <dt>XGBoost</dt><dd><span><b style="width:60.8%"></b></span><em>$1.54</em></dd>
+        <dt>CatBoost</dt><dd><span><b style="width:62.3%"></b></span><em>$1.58</em></dd>
+        <dt>LightGBM</dt><dd><span><b style="width:63.2%"></b></span><em>$1.60</em></dd>
+        <dt>Random Forest</dt><dd><span><b style="width:65.2%"></b></span><em>$1.66</em></dd>
+        <dt>ElasticNet</dt><dd><span><b style="width:100%"></b></span><em>$2.54</em></dd>
+      </dl>
+      <p class="note">Tested on 38,282 rides the models had not seen. Rides are from 2009 to 2015.</p>
+    </figure>
+  </article>
+  <article class="project wide">
+    <div class="copy single">
+      <h3>Finding out why customers leave</h3>
+      <p>I tested several explanations for churn across more than 7,000 customer records. One stood out: customers on month-to-month contracts made up 89% of everyone who left.</p>
+      <p>I turned that into a retention plan written for people who don’t read statistics.</p>
+    </div>
+  </article>
+  <!-- To add a project: copy an <article class="project wide"> block above and put your strongest project first. -->
+</section>
+<section id="work">
+  <h2>Work</h2>
+  <div class="job">
+    <div><h3>SERVPRO</h3><p>Construction Project Manager</p><p class="when">2026 to now</p></div>
+    <ul>
+      <li>Run about 10 projects at once with a 6-person internal team and more than 10 subcontractor firms.</li>
+      <li>Brought AI into estimate analysis, material sourcing and client communication, getting through core project work about three times faster.</li>
+      <li>Lead requirements sessions and turn estimates into scope, schedule and budget, then manage the changes.</li>
+      <li>Earlier, in business development, cut a list of about 1,000 accounts to the 364 worth pursuing and regrouped routes by location, which tripled daily visits.</li>
+    </ul>
+  </div>
+  <div class="job">
+    <div><h3>LCA Vantage</h3><p>Data Analyst Intern</p><p class="when">2021</p></div>
+    <ul><li>Compared pricing and services across more than 10 healthcare competitors, built the Excel dashboards, and presented recommendations to leadership.</li></ul>
+  </div>
+  <div class="job">
+    <div><h3>Yard House, Wood and Iron</h3><p>Server, trainer and host lead</p><p class="when">2021 to now</p></div>
+    <ul><li>Trained new servers and planned staffing for the busiest nights of the year, including March Madness and the World Cup.</li></ul>
+  </div>
+</section>
+<section id="background">
+  <h2>Background</h2>
+  <dl class="facts">
+    <div><dt>AWS Certified Cloud Practitioner</dt><dd>Amazon Web Services, 2026</dd></div>
+    <div><dt>Data Science and AI Bootcamp</dt><dd>Institute of Data and VCU, 500 hours, 2025</dd></div>
+    <div><dt>B.S. in Information Systems</dt><dd>Virginia Commonwealth University, 2022</dd></div>
+  </dl>
+  <p class="tools">I work with Python, SQL, Power BI, Tableau, Excel, Salesforce, AWS and GitHub. I’m a U.S. citizen and eligible for a security clearance.</p>
+</section>
+</main>
+<footer class="end" id="contact">
+  <div class="wrap">
+    <h2>Have a process that needs fixing?</h2>
+    <p>I’m interested in technical consulting, cloud and software implementation work. Tell me what’s slowing your team down.</p>
+    <a href="mailto:amancia016@gmail.com">amancia016@gmail.com</a>
+    <a href="https://linkedin.com/in/anthonymancia">LinkedIn</a>
+    <a href="https://github.com/anthony-mancia">GitHub</a>
+  </div>
+</footer>
+</body>
+</html>
